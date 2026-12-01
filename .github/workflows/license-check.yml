@@ -12,7 +12,6 @@ name: license-check
 #
 # Runs on ubuntu-latest only, whatever the caller's runners are: the check is OS-independent,
 # so it never takes a Windows, macOS or self-hosted Mac runner. Callable from any repository
-# (`uses: pyrlyn/ci/.github/workflows/license-check.yml@main`), directly or through ci.yml's
 # `license` config key.
 #
 # Caller job permissions: contents: read, actions: write (cancel-run).
